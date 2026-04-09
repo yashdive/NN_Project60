@@ -1,0 +1,9 @@
+ipython
+numpy
+matplotlib
+tqdm
+pillow
+scikit-image
+torch
+torchvision
+fastai
